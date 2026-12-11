@@ -1,23 +1,64 @@
-![](https://komarev.com/ghpvc/?username=aspekts&color=red)
-## Hi there 👋, I'm Aspekts, great to meet you!
-### Languages and Tools
-<p align="left"> <a href="https://github.com/aspekts"><img src="https://skillicons.dev/icons?i=nextjs,tailwind,cpp,flutter,raspberrypi,cloudflare,css,discordjs,express,fastapi,git,github,docker,vim,regex,html,js,jquery,nodejs,linux,md,mysql,postgresql,mongodb,netlify,py,react,supabase,ts,vscode"> </a> </p>
+<h1 align="center">Marcus Kamuntu</h1>
 
-# My Stats
 <p align="center">
-<img height="150px" src="https://github-readme-stats.shion.dev/api?username=aspekts&hide_border=true&show_icons=true&count_private=true&theme=gruvbox" />
+  <b>Engineer and founder.</b> Final-year Computer Science (Data Science &amp; AI) at the University of Dundee.<br />
+  Building <a href="https://sendix.ai"><b>Sendix</b></a>. Shipping production software for paying clients since I was 15.
 </p>
 
 <p align="center">
-<a href="https://github.com/aspekts"><img src="https://github-readme-streak-stats-blue-eta.vercel.app?user=aspekts&theme=dark&hide_border=true" alt="GitHub Streak" /></a>
+  <a href="https://aspekts.dev">aspekts.dev</a> ·
+  <a href="https://sendix.ai">sendix.ai</a> ·
+  <a href="https://linkedin.com/in/mkamuntu">LinkedIn</a> ·
+  <a href="mailto:mail@aspekts.dev">mail@aspekts.dev</a>
 </p>
-<a href="https://github.com/aspekts"><img alt="Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=aspekts&bg_color=0D1117&color=eca15b&line=eca15b&point=FFFFFF&hide_border=true" /></a>
 
-# Extra Info about me
-- 🌱 I’m currently a 3rd Year BSc Computer Science Student at the University of Dundee
-- 🔭 I’m currently working on [Sendix](https://sendix.ai) with [@Yarn-Development](https://github.com/Yarn-Development)
-- 💡 In future I plan on finishing my own programming language, known as YarnLang, as well as continue working on other projects in [@Yarn-Development](https://github.com/Yarn-Development)
-- 💬 Ask me about most things related to fullstack development, specifically the MERN, MEAN or Modern stacks and I'd be happy to help you if I have the time!
-- 📫 How to reach me: Either email me at home@aspekts.dev, or [join my discord server](https://discord.gg/GxGTHBC)
+---
 
+### 🚀 Now: founder &amp; lead engineer at [Sendix](https://sendix.ai)
 
+**What the plan promises, delivered.** Sendix checks SEND and ASN support plans in England and Scotland for vague wording, suggests specific replacements for EHCPs and IEPs from evidence already in the file, and tracks whether the provision actually gets delivered. Sendix suggests and you decide: nothing goes into a plan until a person has signed it off.
+
+- **£22.5k in non-dilutive funding**, including Scottish EDGE's **Young EDGE** award
+- **Three awards** at the University of Dundee's Venture 2026 competition
+- Privacy-first by design for public-sector data: PII redaction, zero retention and full audit logging
+
+### 🏆 Highlights
+
+| | |
+|---|---|
+| 🥇 **Winner, BlackRock track, GUTS 2026** | [Unclaimed](https://web-production-82b74.up.railway.app): compares every combination of support a Glasgow household could claim and ranks the best three. I built the calculation layer. |
+| 🥇 **1st place, DUCS Quackathon 2025** | Campus Companion: a 24-hour build in Next.js and Supabase. |
+| 🧑‍💼 **Vice President, Dundee University Computing Society** | 2025–26. Ran the sold-out Quackathon 2026. |
+| 🏦 **JPMorganChase Code for Good** | Led the backend of a volunteer-driver coordination app for Glasgow Children's Hospital Charity. |
+| 🏧 **Technical lead, NCR Atleos industry project** | [ATM diagnostics](https://github.com/aspekts/industrial-team-project) across 7 log sources: Isolation Forest anomaly scoring, correlated into incidents. |
+| 🎮 **250,000+ users** | Co-founded and led [Pollo Game Boat](https://github.com/Pollo-Game-Boat), a Discord economy game, at 15. Migrated it from MySQL to MongoDB under load. |
+
+### 🛠️ Selected work
+
+| Project | What it is | Built with |
+|---|---|---|
+| [**FluxFile**](https://github.com/aspekts/FluxFile) | Distributed file conversion: a containerised worker pool behind BullMQ with backpressure, live progress over WebSockets, AES-256 zero-knowledge storage and Stripe billing | Next.js · BullMQ · Redis · Docker |
+| [**Viva**](https://github.com/aspekts/viva) | *You didn't write it. Can you defend it?* Finds the parts of an AI-written codebase no human understands, then questions you on the riskiest ones before you ship. HackTheBurgh XIII | TypeScript · Gemini · ElevenLabs |
+| [**Jotter**](https://github.com/aspekts/study-companion) | A study coach running on local Gemma 4: one two-minute next move, and marking of photographed handwritten work. Build with Gemma, Aberdeen | Next.js · Flask · Ollama |
+| [**PoeAPI**](https://github.com/aspekts/PoeAPI) | A self-hostable reverse engineering of Quora's private Poe API. **70+ ⭐**, still my most-starred repo | Python · FastAPI |
+| [**Quartz-Lite**](https://github.com/aspekts/quartz-lite) | A fault-tolerant job scheduler with a custom thread pool, SQL persistence and a JUnit suite aimed at race conditions | Java · `java.util.concurrent` |
+| [**EV Pathfinding**](https://github.com/aspekts/urban-ev-pathfinding) | Custom A* over a 370,000+ node road graph, weighing distance, traffic and battery | Python · NetworkX · GeoPandas |
+| [**IIS Data Warehouse**](https://github.com/aspekts/iis-data-warehousing) | IIS logs into a star schema, with geolocation and bot detection, visualised in Tableau | Python · PostgreSQL |
+
+### 🧰 Stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,py,java,nextjs,react,tailwind,nodejs,fastapi,postgres,mongodb,redis,kafka,docker,azure,cloudflare,supabase,githubactions,linux&perline=9" alt="TypeScript, Python, Java, Next.js, React, Tailwind, Node.js, FastAPI, PostgreSQL, MongoDB, Redis, Kafka, Docker, Azure, Cloudflare, Supabase, GitHub Actions, Linux" />
+</p>
+
+**AI and ML:** Azure OpenAI, Gemini, local models with Ollama, scikit-learn, structured output validation<br />
+**Systems:** job queues and backpressure, event-driven design, concurrency, self-hosting on my own homelab
+
+### 📊 Stats
+
+<p>
+  <img height="165" src="https://github-readme-stats.shion.dev/api?username=aspekts&hide_border=true&show_icons=true&count_private=true&theme=gruvbox" alt="GitHub stats" />
+  <img height="165" src="https://streak-stats.demolab.com?user=aspekts&theme=gruvbox&hide_border=true" alt="GitHub streak" />
+</p>
+
+<sub>Also on my desk: YarnLang, my own programming language, still unfinished. Off it: go-karting.</sub>
