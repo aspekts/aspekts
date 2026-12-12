@@ -49,6 +49,7 @@ It started with one family. A client's daughter was given an EHCP that only prom
 |---|---|
 | 🥇 **Winner, Best Use of Entire, HackTheBurgh XIII** | [Viva](https://github.com/aspekts/viva): finds the parts of an AI-written codebase no human understands, then questions you on the riskiest ones before you ship. |
 | 🥇 **Winner, BlackRock track, GUTS 2026** | [Unclaimed](https://web-production-82b74.up.railway.app): compares every combination of support a Glasgow household could claim and ranks the best three. I built the calculation layer. |
+| 🥇 **Winner, Build with Gemma, GDG Aberdeen 2026** | [Jotter](https://github.com/aspekts/study-companion): a study coach running on local Gemma 4 that marks photographed handwritten work. |
 | 🥇 **1st place, DUCS Quackathon 2025** | Campus Companion: a 24-hour build in Next.js and Supabase. |
 | 🚀 **YC Startup School** | One of fewer than 10 students from Scotland accepted. |
 | 🧑‍💼 **Vice President, Dundee University Computing Society** | 2025–26. Ran the sold-out Quackathon 2026. |
@@ -61,7 +62,7 @@ It started with one family. A client's daughter was given an EHCP that only prom
 |---|---|---|
 | [**FluxFile**](https://github.com/aspekts/FluxFile) | Distributed file conversion: a containerised worker pool behind BullMQ with backpressure, live progress over WebSockets, AES-256 zero-knowledge storage and Stripe billing | Next.js · BullMQ · Redis · Docker |
 | [**Viva**](https://github.com/aspekts/viva) | *You didn't write it. Can you defend it?* Finds the parts of an AI-written codebase no human understands, then questions you on the riskiest ones before you ship. 🥇 Best Use of Entire, HackTheBurgh XIII | TypeScript · Gemini · ElevenLabs |
-| [**Jotter**](https://github.com/aspekts/study-companion) | A study coach running on local Gemma 4: one two-minute next move, and marking of photographed handwritten work. Build with Gemma, Aberdeen | Next.js · Flask · Ollama |
+| [**Jotter**](https://github.com/aspekts/study-companion) | A study coach running on local Gemma 4: one two-minute next move, and marking of photographed handwritten work. 🥇 Winner, Build with Gemma, Aberdeen | Next.js · Flask · Ollama |
 | [**PoeAPI**](https://github.com/aspekts/PoeAPI) | A self-hostable reverse engineering of Quora's private Poe API. **70+ ⭐**, still my most-starred repo | Python · FastAPI |
 | [**Quartz-Lite**](https://github.com/aspekts/quartz-lite) | A fault-tolerant job scheduler with a custom thread pool, SQL persistence and a JUnit suite aimed at race conditions | Java · `java.util.concurrent` |
 | [**EV Pathfinding**](https://github.com/aspekts/urban-ev-pathfinding) | Custom A* over a 370,000+ node road graph, weighing distance, traffic and battery | Python · NetworkX · GeoPandas |
