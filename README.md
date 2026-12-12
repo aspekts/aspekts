@@ -1,13 +1,14 @@
 <h1 align="center">Marcus Kamuntu</h1>
 
 <p align="center">
-  <b>Engineer and founder.</b> Final-year Computer Science (Data Science &amp; AI) at the University of Dundee.<br />
-  Building <a href="https://sendix.ai"><b>Sendix</b></a>. Shipping production software for paying clients since I was 15.
+  <b>Founder. Shipping since 15.</b><br />
+  Solo founder of <a href="https://sendix.ai"><b>Sendix</b></a>, built alongside a final-year Computer Science (Data Science &amp; AI) degree at Dundee.<br />
+  Three companies started, 250,000+ users reached, and a funded, award-winning startup before graduating.
 </p>
 
 <p align="center">
-  <a href="https://aspekts.dev">aspekts.dev</a> ·
   <a href="https://sendix.ai">sendix.ai</a> ·
+  <a href="https://aspekts.dev">aspekts.dev</a> ·
   <a href="https://linkedin.com/in/mkamuntu">LinkedIn</a> ·
   <a href="mailto:mail@aspekts.dev">mail@aspekts.dev</a>
 </p>
@@ -16,12 +17,23 @@
 
 ### 🚀 Now: solo founder of [Sendix](https://sendix.ai)
 
-**See whether each child's support is working, before the review.** Sendix is review preparation software for schools. It reads the reports, tracking and notes a school already holds for every child with a support plan (EHC plans, IEPs, Child's Plans and school support plans, in any format). It maps that evidence to each outcome and suggests a status, showing the exact words and the page behind it. Staff decide every status, and the review paperwork is filled in before the meeting.
+**See whether each child's support is working, before the review.** Sendix is review preparation software for schools. It reads the reports, tracking and notes a school already holds for every child with a support plan, from EHC plans to IEPs and Child's Plans. It maps the evidence to each outcome and suggests a status, showing the exact words behind it, and the review paperwork is ready before the meeting.
 
-- **£22.5k in non-dilutive funding**, including Scottish EDGE's **Young EDGE** award (round 27)
+It started with one family. A client's daughter was given an EHCP that only promised "access to" speech and language therapy, and her mother spent six months and half her salary at tribunal. I stopped writing a paper about the problem and built the fix.
+
+- **£22.5k in non-dilutive funding**, including Scottish EDGE's **Young EDGE** award
 - **Three awards through Dundee's Venture 2026:** a Venture award, the ESBF Fellowship award and a Techscaler Award
 - **Finalist, Ethnic Minority Startup of the Year**, Scottish Ethnic Minority Talent Awards 2026
-- The app, its data and the AI model all run in the UK, and names and pupil numbers are removed before the model reads anything. Cyber Essentials certified, ICO registered, and connected to SIMS, Bromcom and Arbor through Xporter
+- **Advised by** Paddy McGrath (founder of #enable, formerly VP Education EMEA at Everway) and Karen Howell (SENCO and former council SEN officer)
+- **Every role:** product, engineering and sales. Every school walkthrough is with me
+
+### 🧭 Founder track record
+
+| | | |
+|---|---|---|
+| **2026 to now** | [**Sendix**](https://sendix.ai) | Solo founder. Funded, with four awards and a national finalist place in its first year |
+| **2021 to now** | **Yarn Development** | Started a development agency at 15. Production systems for paying clients in education, hospitality and professional services, from requirements to post-launch support |
+| **2021 to 2022** | [**Pollo Game Boat**](https://github.com/Pollo-Game-Boat) | Co-founded and led engineering at 15 for a Discord economy game that reached **250,000+ users**. Migrated it from MySQL to MongoDB under load |
 
 ### 🔬 Research: honours project, with Turnitin
 
@@ -36,7 +48,6 @@
 | 🧑‍💼 **Vice President, Dundee University Computing Society** | 2025–26. Ran the sold-out Quackathon 2026. |
 | 🏦 **JPMorganChase Code for Good** | Led the backend of a volunteer-driver coordination app for Glasgow Children's Hospital Charity. |
 | 🏧 **Technical lead, NCR Atleos industry project** | [ATM diagnostics](https://github.com/aspekts/industrial-team-project) across 7 log sources: Isolation Forest anomaly scoring, correlated into incidents. |
-| 🎮 **250,000+ users** | Co-founded and led [Pollo Game Boat](https://github.com/Pollo-Game-Boat), a Discord economy game, at 15. Migrated it from MySQL to MongoDB under load. |
 
 ### 🛠️ Selected work
 
