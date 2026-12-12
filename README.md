@@ -13,6 +13,10 @@
   <a href="mailto:mail@aspekts.dev">mail@aspekts.dev</a>
 </p>
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=aspekts&color=red" alt="Profile views" />
+</p>
+
 ---
 
 ### 🚀 Now: solo founder of [Sendix](https://sendix.ai)
