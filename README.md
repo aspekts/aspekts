@@ -47,11 +47,11 @@ It started with one family. A client's daughter was given an EHCP that only prom
 
 | | |
 |---|---|
+| 🚀 **YC Startup School Paris '26** | One of fewer than 10 students from Scotland accepted. |
 | 🥇 **Winner, Best Use of Entire, HackTheBurgh XIII** | [Viva](https://github.com/aspekts/viva): finds the parts of an AI-written codebase no human understands, then questions you on the riskiest ones before you ship. |
 | 🥇 **Winner, BlackRock track, GUTS 2026** | [Unclaimed](https://web-production-82b74.up.railway.app): compares every combination of support a Glasgow household could claim and ranks the best three. I built the calculation layer. |
 | 🥇 **Winner, Build with Gemma, GDG Aberdeen 2026** | [Jotter](https://github.com/aspekts/study-companion): a study coach running on local Gemma 4 that marks photographed handwritten work. |
 | 🥇 **1st place, DUCS Quackathon 2025** | Campus Companion: a 24-hour build in Next.js and Supabase. |
-| 🚀 **YC Startup School** | One of fewer than 10 students from Scotland accepted. |
 | 🧑‍💼 **Vice President, Dundee University Computing Society** | 2025–26. Ran the sold-out Quackathon 2026. |
 | 🏦 **JPMorganChase Code for Good** | Led the backend of a volunteer-driver coordination app for Glasgow Children's Hospital Charity. |
 | 🏧 **Technical lead, NCR Atleos industry project** | [ATM diagnostics](https://github.com/aspekts/industrial-team-project) across 7 log sources: Isolation Forest anomaly scoring, correlated into incidents. |
