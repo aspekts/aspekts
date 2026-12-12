@@ -73,7 +73,7 @@ It started with one family. A client's daughter was given an EHCP that only prom
 ### 📊 Stats
 
 <p>
-  <img height="165" src="https://github-readme-stats.shion.dev/api?username=aspekts&hide_border=true&show_icons=true&count_private=true&theme=gruvbox" alt="GitHub stats" />
+  <img height="165" src="https://readme-stats-beta-one.vercel.app/api?username=aspekts&hide_border=true&show_icons=true&count_private=true&theme=gruvbox" alt="GitHub stats" />
   <img height="165" src="https://streak-stats.demolab.com?user=aspekts&theme=gruvbox&hide_border=true" alt="GitHub streak" />
 </p>
 
