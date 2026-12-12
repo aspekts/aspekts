@@ -14,13 +14,18 @@
 
 ---
 
-### 🚀 Now: founder &amp; lead engineer at [Sendix](https://sendix.ai)
+### 🚀 Now: solo founder of [Sendix](https://sendix.ai)
 
-**What the plan promises, delivered.** Sendix checks SEND and ASN support plans in England and Scotland for vague wording, suggests specific replacements for EHCPs and IEPs from evidence already in the file, and tracks whether the provision actually gets delivered. Sendix suggests and you decide: nothing goes into a plan until a person has signed it off.
+**See whether each child's support is working, before the review.** Sendix is review preparation software for schools. It reads the reports, tracking and notes a school already holds for every child with a support plan (EHC plans, IEPs, Child's Plans and school support plans, in any format). It maps that evidence to each outcome and suggests a status, showing the exact words and the page behind it. Staff decide every status, and the review paperwork is filled in before the meeting.
 
-- **£22.5k in non-dilutive funding**, including Scottish EDGE's **Young EDGE** award
-- **Three awards** at the University of Dundee's Venture 2026 competition
-- Privacy-first by design for public-sector data: PII redaction, zero retention and full audit logging
+- **£22.5k in non-dilutive funding**, including Scottish EDGE's **Young EDGE** award (round 27)
+- **Three awards through Dundee's Venture 2026:** a Venture award, the ESBF Fellowship award and a Techscaler Award
+- **Finalist, Ethnic Minority Startup of the Year**, Scottish Ethnic Minority Talent Awards 2026
+- The app, its data and the AI model all run in the UK, and names and pupil numbers are removed before the model reads anything. Cyber Essentials certified, ICO registered, and connected to SIMS, Bromcom and Arbor through Xporter
+
+### 🔬 Research: honours project, with Turnitin
+
+***Robust LLM Authorship Attribution of Student Essays via Reasoning Structure.*** Students disguise LLM-written essays with paraphrasers and "humaniser" tools. I'm testing whether the structure of an essay's reasoning can identify which LLM wrote it, and whether that holds up against the tools students actually use. The structure is an argument graph of propositions and the relations between them. The comparison is a graph transformer over those graphs against a Longformer baseline.
 
 ### 🏆 Highlights
 
